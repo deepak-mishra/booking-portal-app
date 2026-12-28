@@ -1,0 +1,97 @@
+.app-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.app-main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.button-primary {
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 4px;
+  color: white;
+  background: var(--primary);
+  text-decoration: none;
+}
+
+.button-primary:disabled {
+  opacity: 0.6;
+}
+
+.alert,
+.field-error {
+  margin: 0;
+  color: var(--danger);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bookings-wrapper {
+  overflow-x: auto;
+}
+
+.bookings {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.bookings th,
+.bookings td {
+  padding: 10px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.status-confirmed {
+  color: var(--primary);
+}
+
+.status-pending {
+  color: #855000;
+}
+
+.status-cancelled {
+  color: var(--muted);
+}
+
+.table-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.booking-details dt {
+  color: var(--muted);
+}
+
+.booking-details dd {
+  margin: 0 0 12px;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 400px;
+}
